@@ -1,0 +1,37 @@
+body{
+    background-color: aqua;
+}
+#container{
+    border: 2px solid green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container{
+   margin-top: 113px;
+   margin-left: 431px;
+   margin-right: 531px;
+   height: 500px;
+   width: 311px;
+   text-align: center;
+   background-color: purple;
+
+}
+#all{
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+input::placeholder{
+    color: rgb(75, 4, 75);
+}
+input{
+    background-color: plum;
+    height: 31px;
+}
+h1{
+    color: aliceblue;
+}
+#result{
+    color: whitesmoke;
+}
